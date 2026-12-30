@@ -31,7 +31,7 @@ The requirements of these requirements.
 
 | ID | Requirement | Status | Proof |
 | ---- | ------------- | -------- | ------- |
-| R3.1 | The code is at <https://github.com/richelbilderbeek/TimePoll> | Done | [1](https://github.com/richelbilderbeek/TimePoll) |
+| R3.1 | The code is in [a public repository](https://github.com/richelbilderbeek/TimePoll) | Done | [1](https://github.com/richelbilderbeek/TimePoll) |
 | R3.2 | Written in C++ | Done | [1](https://github.com/richelbilderbeek/TimePoll/blob/main/timepoll_test.cpp) |
 | R3.3 | TimePoll is free software, with the AGPL 3.0 license | Done | [1](https://github.com/richelbilderbeek/TimePoll/blob/main/LICENSE) |
 
