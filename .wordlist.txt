@@ -3,3 +3,8 @@ Codecov
 Richèl
 TimePoll
 timepoll
+CI
+GoatCounter
+Zensical
+ID
+AGPL
